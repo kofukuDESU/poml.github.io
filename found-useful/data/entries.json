@@ -1,7 +1,7 @@
 {
   "site": {
-    "title": "Found Useful",
-    "tagline": "A personal index of the things that actually helped.",
+    "title": "Posts of My Life",
+    "tagline": "A personal index of the things that took a part in my life.",
     "repo": "",
     "branch": "main",
     "path": "data/entries.json",
