@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Found Useful</title>
+<meta name="description" content="A personal, ad-free index of the things that actually helped.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111419'/%3E%3Cpath d='M20 44V20l24 24V20' stroke='%2334d399' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="./">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="28" height="28"><path d="M20 44V20l24 24V20" stroke="currentColor" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong id="site-title">Found Useful</strong>
+        <small id="site-tagline">Loading&hellip;</small>
+      </span>
+    </a>
+
+    <div class="toolbar">
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="search" type="search" placeholder="Search everything&hellip;" autocomplete="off" spellcheck="false" aria-label="Search entries">
+        <kbd class="search-kbd">/</kbd>
+      </div>
+      <button id="theme-toggle" class="icon-btn" type="button" title="Theme: dark. Click to change." aria-label="Change theme">
+        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg>
+        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></g></svg>
+        <svg class="ico-amoled" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg>
+      </button>
+      <a id="edit-link" class="icon-btn" href="#" target="_blank" rel="noopener noreferrer" title="Edit the content file on GitHub" aria-label="Edit on GitHub" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4l10-10-4-4L4 16v4z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="1.9"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap layout">
+  <aside class="sidebar">
+    <nav id="cat-nav" class="cat-nav" aria-label="Categories"></nav>
+    <div class="sidebar-foot">
+      <a class="ghost-btn" href="add.html">+ Add an entry</a>
+      <button id="copy-md" class="ghost-btn" type="button">Copy visible as Markdown</button>
+      <p class="sidebar-hint">Tip: press <kbd>/</kbd> to search, <kbd>Esc</kbd> to clear.</p>
+    </div>
+  </aside>
+
+  <main id="content" class="content">
+    <div id="status-bar" class="status-bar" aria-live="polite">
+      <span id="result-count" class="result-count"></span>
+      <div id="tagbar" class="tagbar"></div>
+    </div>
+    <div id="entries" class="entries-root"></div>
+    <div id="empty" class="empty" hidden>
+      <h3>Nothing matched</h3>
+      <p>Try a different word, or clear the filters.</p>
+      <button id="clear-filters" class="ghost-btn" type="button">Clear search and filters</button>
+    </div>
+  </main>
+</div>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <p id="foot-line" class="foot-line"></p>
+    <p class="foot-links">
+      <a href="add.html">Add an entry</a>
+      <span aria-hidden="true">·</span>
+      <a id="foot-edit" href="#" target="_blank" rel="noopener noreferrer" hidden>Edit on GitHub</a>
+      <span aria-hidden="true">·</span>
+      <a href="#" id="foot-top">Back to top</a>
+    </p>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
